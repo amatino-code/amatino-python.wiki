@@ -1,10 +1,10 @@
 ## Strict dynamic type checking
 
-Amatino Python aims to be as easy to integrate as possible. It should clearly signal its expectations. To that end, all Amatino code should enforce strict dynamic type checking. For example, if a function expects a `str` argument, and it is not provided with a `str`, it should immediately `raise` a `TypeError`.
+Amatino Python aims to be as easy to integrate as possible. It should clearly signal its expectations, and signal failure as early in execution as possible. To that end, all Amatino code should enforce strict dynamic type checking. For example, if a function expects a `str` argument, and it is not provided with an instance of `str`, it should immediately `raise` a `TypeError`.
 
 The alternative is to fail in some derived manner. For example, an incorrect input type might manifest itself as a `400 - Bad Request` response from the Amatino API. The reason for the failure is now obfuscated behind several layers of the call stack.
 
-By enforcing strict dynamic type checking, Amatino Python makes the reasons for failure absolutely clear. `TypeError` descriptions should be concise, explicit, and comprehensive. For example:
+By enforcing strict dynamic type checking, Amatino Python makes the reasons for failure absolutely clear, close to the root cause of the failure. `TypeError` descriptions should be concise, explicit, and comprehensive. For example:
 
 ```python
 def expects_string(foo: str):
