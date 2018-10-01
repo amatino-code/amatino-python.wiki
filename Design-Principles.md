@@ -1,3 +1,11 @@
+These are the principles that guide development of the Amatino Python library. They are not hard-and-fast rules, but guidance that may be adjusted through debate.
+
+- Strict dynamic type checking
+- Optional static type checking
+- Immutable objects
+- No third party dependencies
+- Aesthetics
+
 ## Strict dynamic type checking
 
 Amatino Python aims to be as easy to integrate as possible. It should clearly signal its expectations, and signal failure as early in execution as possible. To that end, all Amatino code should enforce strict dynamic type checking. For example, if a function expects a `str` argument, and it is not provided with an instance of `str`, it should immediately `raise` a `TypeError`.
@@ -42,6 +50,7 @@ Amatino should require no third party dependencies beyond the Python standard li
 
 There is one exception: The `typing` module. `typing` walks in a netherworld between the standard library and third-party dependency, being a back port of PEP484 to older Python versions. Excluding it would, in combination with the principle of including strong static type checking, preclude installation of Amatino on older Python versions.
 
-## Style
+## Aesthetics
 
 * No more than 80 characters per line
+* General compliance with [PEP-8](https://www.python.org/dev/peps/pep-0008)
