@@ -34,6 +34,14 @@ transaction = Transaction()
 transaction.description = 3 # Should raise error
 ```
 
+## No third party dependencies
+
+When a developer is considering including Amatino in their project, they should only need to consider the inclusion of Amatino itself. They should not need to consider the inclusion of other libraries.
+
+Amatino should require no third party dependencies beyond the Python standard library.
+
+There is one exception: The `typing` module. `typing` walks in a netherworld between the standard library and third-party dependency, being a back port of PEP484 to older Python versions. Excluding it would, in combination with the principle of including strong static type checking, preclude installation of Amatino on older Python versions.
+
 ## Style
 
 * No more than 80 characters per line
