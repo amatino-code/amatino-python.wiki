@@ -1,10 +1,10 @@
 These are the principles that guide development of the Amatino Python library. They are not hard-and-fast rules, but guidance that may be adjusted through debate.
 
-- Strict dynamic type checking
-- Optional static type checking
-- Immutable objects
-- No third party dependencies
-- Aesthetics
+- [Strict dynamic type checking](https://github.com/amatino-code/amatino-python/wiki/Design-Principles#strict-dynamic-type-checking)
+- [Optional static type checking](https://github.com/amatino-code/amatino-python/wiki/Design-Principles#optional-static-type-checking)
+- [Immutable objects](https://github.com/amatino-code/amatino-python/wiki/Design-Principles#immutable-objects)
+- [No third party dependencies](https://github.com/amatino-code/amatino-python/wiki/Design-Principles#no-third-party-dependencies)
+- [Aesthetics](https://github.com/amatino-code/amatino-python/wiki/Design-Principles#aesthetics)
 
 ## Strict dynamic type checking
 
