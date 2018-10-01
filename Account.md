@@ -12,7 +12,7 @@ The Accounts that compose an Entity may be viewed together as part of the Tree.
 
 ### `.id_` - _int_
 
-An identifier for this account, unique within an Entity
+An identifier for this account, unique within an Entity. Note the trailing underscore, necessary to prevent clobbering of Python's inbuilt `id` property.
 
 _Example_: `42`
 
@@ -94,4 +94,3 @@ _Example_: `"#FFFFFF"`
 ## Methods
 
 [Under Construction]
-
