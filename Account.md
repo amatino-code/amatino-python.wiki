@@ -61,7 +61,7 @@ _Example_: `none`
 
 ---
 
-### `.denomination` - `Denomination`
+### `.denomination` - _Denomination_
 
 The denominating unit of this Account, either a GlobalUnit or a CustomUnit.
 
