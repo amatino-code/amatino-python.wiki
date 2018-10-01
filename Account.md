@@ -53,7 +53,7 @@ The identifier of this Account's denominating Global Unit, or `none` if this Acc
 _Example_: `5`
 
 ---
-### `.custom_unit_id` - _int_ or _`null`_
+### `.custom_unit_id` - _int_ or _`None`_
 
 The identifier of this Account's denominating Custom Unit, or `none` if this Account is denominated by a Global Unit
 
