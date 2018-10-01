@@ -23,6 +23,17 @@ Static type checking is provided by strict [PEP 484](https://www.python.org/dev/
 
 Of course, static checking is optional. A developer who is unfamiliar with static type-checking, or wishes not to employ it, should be in no way inconvenienced or hindered by its inclusion. In fact, they should not even notice static checking exists.
 
+## Immutable Objects
+
+All Amatino objects should be immutable. Immutability is desired because it reduces cognitive load on the developer. When working with an immutable object, the developer need only reason about what the object is and what it does. They do not need to reason, as is the case with a mutable object, about the object's state.
+
+Immutability should be clearly and explicitly signalled. An attempt to mutate object state should raise an informative error. For example:
+
+```python
+transaction = Transaction()
+transaction.description = 3 # Should raise error
+```
+
 ## Style
 
 * No more than 80 characters per line
