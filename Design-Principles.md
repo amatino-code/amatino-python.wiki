@@ -21,7 +21,7 @@ Some developers choose to enforce static type checking on their Python software.
 
 Static type checking is provided by strict [PEP 484](https://www.python.org/dev/peps/pep-0484/) compliance, up to that which may be interpreted by Python 3.4. During development, Amatino Python code should be linted by [mypy](http://mypy-lang.org) or similarly PEP 484 compliant linting library.
 
-Of course, static checking is optional. A developer who is unfamiliar with static type-checking, or wishes not to employ it, should be in no way inconvenienced or hindered by its inclusion.
+Of course, static checking is optional. A developer who is unfamiliar with static type-checking, or wishes not to employ it, should be in no way inconvenienced or hindered by its inclusion. In fact, they should not even notice static checking exists.
 
 ## Style
 
