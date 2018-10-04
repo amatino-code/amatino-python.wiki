@@ -96,7 +96,7 @@ _Example_: See [Color](https://github.com/amatino-code/amatino-python/wiki/Color
 
 ## Methods
 
-### classmethod `.create()`
+### classmethod `.create()` -> Account
 
 Create a new Account
 
@@ -124,7 +124,7 @@ cash_on_hand = Account.create(
 )
 ```
 ---
-### classmethod `.retrieve()`
+### classmethod `.retrieve()` -> Account
 
 Retrieve an existing Account.
 
@@ -144,7 +144,7 @@ cash_on_hand = Account.retrieve(
 )
 ```
 ---
-### `.update()`
+### `.update()` -> Account
 
 Update this Account with new metadata. *NB:* The Account instance is *not* updated in place. A new instance of Account is returned, containing the prescribed changes.
 
@@ -167,6 +167,7 @@ updated_account = cash_on_hand.update(
   description='An updated, Mk 2.0, revised, epic description'
 )
 ```
+
 ---
 ### `.delete()`
 
