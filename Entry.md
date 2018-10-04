@@ -4,7 +4,7 @@ Entries compose [Transactions](https://github.com/amatino-code/amatino-python/wi
 
 When consuming the Amatino API, operations involving Entries always occur as part of a Transaction request. For example, when creating a Transaction, you will specify a list of Entry objects under the entries key. You will never send or recieve an Entry object on its own to or from the Amatino API.
 
-Unlike almost all other classes in Amatino Python, Entries are initialised using the native `__init_\_` initialiser rather than through a class method.
+Unlike almost all other classes in Amatino Python, Entries are initialised using the native `__init__` initialiser rather than through a class method.
 
 ## Parameters
 
