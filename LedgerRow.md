@@ -30,6 +30,7 @@ __Example__: `'Recognise receipt of sweet loot'`
 The integer identifier of the Account to which the opposing [Entry](https://github.com/amatino-code/amatino-python/wiki/Entry) allocates value. Or, if there are more than two Entries party to the summarised Transaction, `None`.
 
 __Example__: `None`
+
 ---
 ### `.opposing_account_name` - _str_
 
