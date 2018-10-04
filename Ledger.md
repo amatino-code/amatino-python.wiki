@@ -34,22 +34,22 @@ The Account that this Ledger describes.
 ---
 ### `.denomination` - [_Denomation_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Denomination)
 
-The denominating unit of this Ledger, either a [`GlobalUnit`](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) or a [`CustomUnit`](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit)
+The denominating unit of this Ledger, either a [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) or a [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit)
 
 ---
 ### `.start_time` - _datetime_
 
-The earliest `Transaction` time presented by this `Ledger`.
+The earliest Transaction time presented by this Ledger.
 
 ---
 ### `.end_time` - _datetime_
 
-The latest `Transaction` time presented by this `Ledger`.
+The latest Transaction` time presented by this `Ledger.
 
 ---
 ### `.recursive` - _bool_
 
-An assertion that this is not a [`RecursiveLedger`](https://github.com/amatino-code/amatino-code/amatino-python/wiki/RecursiveLedger)
+An assertion that this is not a [RecursiveLedger](https://github.com/amatino-code/amatino-code/amatino-python/wiki/RecursiveLedger)
 
 _Example_: `False`
 
@@ -61,14 +61,14 @@ The time at which this Ledger object was generated.
 ---
 ### `.global_unit_id` - _Optional[int]_
 
-The integer identifier of the [`GlobalUnit`](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) denominating this Ledger, if any.
+The integer identifier of the [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) denominating this Ledger, if any.
 
 _Example_: `5`
 
 ---
 ### `.custom_unit_id` - _Optional[int]_
 
-The integer identifier of the [`CustomUnit`](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit) denominating this Ledger, if any.
+The integer identifier of the [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit) denominating this Ledger, if any.
 
 _Example_: `None`
 
@@ -87,14 +87,14 @@ The integer number of pages that in total cover all potential Ledger data meetin
 ---
 ### `.order` - [_LedgerOrder_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/LedgerOrder)
 
-The order in which `[LedgerRows]` are presented in this Ledger instance, either youngest first or oldest first.
+The order in which [LedgerRows] are presented in this Ledger instance, either youngest first or oldest first.
 
 _Example_: `LedgerOrder.YOUNGEST_FIRST`
 
 ---
 ### `.rows` - _List[[LedgerRow](https://github.com/amatino-code/amatino-code/amatino-python/wiki/LedgerRow)]_
 
-A list of `LedgerRow` instances describing all the `Transactions` satisfying the parameters supplied to this `Ledger`
+A list of LedgerRow instances describing all the Transactions satisfying the parameters supplied to this Ledger
 
 ## Methods
 
