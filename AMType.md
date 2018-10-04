@@ -13,7 +13,8 @@ cash_account = Account.create(
   session=session,
   entity=mega_corp,
   name='Cash',
-  am_type=AMType.asset # <-- AMType enumeration as `.asset`
+  am_type=AMType.asset # <-- AMType enumeration as `.asset`,
+  denomination=usd
 )
 ```
 
