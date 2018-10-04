@@ -39,21 +39,21 @@ The Amatino type of the Account, one of `.asset`, `.liability`, `.income`, `.exp
 _Example_: `Type.income`
 
 ---
-### `.parentAccountId` - _int_ or _`None`_
+### `.parentAccountId` - Optional[_int_] (_int_ or _`None`_)
 
 The identifier of this Account's parent, if there is one
 
 _Example_: `154`
 
 ---
-### `.global_unit_id` - _int_ or _`None`_
+### `.global_unit_id` - Optional[_int_] (_int_ or _`None`_)
 
 The identifier of this Account's denominating Global Unit, or `none` if this Account is denominated by a Custom Unit
 
 _Example_: `5`
 
 ---
-### `.custom_unit_id` - _int_ or _`None`_
+### `.custom_unit_id` - Optional[_int_] (_int_ or _`None`_)
 
 The identifier of this Account's denominating Custom Unit, or `none` if this Account is denominated by a Global Unit
 
@@ -69,7 +69,7 @@ _Example_: See Denomination
 
 ---
 
-### `.counterPartyEntityId` - _str_ or _`None`_
+### `.counterPartyEntityId` - Optional[_str_] (_str_ or _`None`_)
 
 The identifier of an Entity identified as a counter-party to this Account, if any
 
@@ -83,11 +83,11 @@ Friendly description of this Account
 _Example_: `"Sweet loot from accounting API subscriptions"`
 
 ---
-### `.colour` - _str_
+### `.color` - [_Color_](https://github.com/amatino-code/amatino-python/wiki/Color)
 
-Hex colour value associated with this Account
+Hex colour value associated with this Account, stored in an instance of [Color](https://github.com/amatino-code/amatino-python/wiki/Color)
 
-_Example_: `"#FFFFFF"`
+_Example_: See [Color](https://github.com/amatino-code/amatino-python/wiki/Color)
 
 ## Methods
 
@@ -142,3 +142,27 @@ cash_on_hand = Account.retrieve(
 ### `.update()`
 
 Update this Account with new metadata. *NB:* The Account instance is *not* updated in place. A new instance of Account is returned, containing the prescribed changes.
+
+All parameters are optional. Any parameter that you do not provide will be assigned the existing Account value.
+
+#### Parameters
+
+1. name: _Optional[str]_
+2. am_type: [_Optional[AMType]_](https://github.com/amatino-code/amatino-python/wiki/AMType)
+3. parent: [_Optional[Account]_](https://github.com/amatino-code/amatino-python/wiki/Account)
+4. description: _Optional[str]_
+5. denomination: [_Optional[Denomination]_](https://github.com/amatino-code/amatino-python/wiki/Denomination)
+6. counterparty: [_Optional[Entity]_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+7. color: [_Optional[Color]_](https://github.com/amatino-code/amatino-python/wiki/Color)
+
+#### Example
+
+```python
+updated_account = cash_on_hand.update(
+  description='An updated, Mk 2.0, revised, epic description'
+)
+```
+---
+### `.delete()`
+
+Not yet implemented.
