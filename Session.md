@@ -14,7 +14,7 @@ Under the hood, this is a 256-bit random number generated in a cryptographically
 
 _Example_: `'4LGpi3-kMcyRHY-MW3Qa2HzJ2tIvNJfuOkffq5-uVzE='`
 
-### `.session_id - _int_
+### `.session_id` - _int_
 
 A 64-bit integer identifier for this Session.
 
