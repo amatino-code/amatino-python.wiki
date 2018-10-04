@@ -5,3 +5,7 @@
 * [Entity](https://github.com/amatino-code/amatino-python/wiki/Entity)
 * [Account](https://github.com/amatino-code/amatino-python/wiki/Account)
 * [Transaction](https://github.com/amatino-code/amatino-python/wiki/Transaction)
+
+### Derived
+* [Ledger](https://github.com/amatino-code/amatino-python/wiki/Ledger)
+* [RecursiveLedger](https://github.com/amatino-code/amatino-python/wiki/RecursiveLedger)
