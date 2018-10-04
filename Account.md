@@ -91,4 +91,54 @@ _Example_: `"#FFFFFF"`
 
 ## Methods
 
-[Under Construction]
+### classmethod `.create()`
+
+Create a new Account
+
+#### Parameters
+
+1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
+2. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+3. name: _str_
+4. am_type: [_AMType_](https://github.com/amatino-code/amatino-python/wiki/AMType)
+5. denomination: [_Denomination_](https://github.com/amatino-code/amatino-python/wiki/Denomination)
+6. description: _Optional[str]_
+7. parent: [_Optional[Account]_](https://github.com/amatino-code/amatino-python/wiki/Account)
+8. counter_party: [_Optional[Entity]_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+9. color: [_Optional[Color]_](https://github.com/amatino-code/amatino-python/wiki/Color)
+
+#### Example
+
+```python
+cash_on_hand = Account.create(
+  session=session,
+  entity=mega_corp,
+  description='Cash on hand',
+  am_type=AMType.asset,
+  denomination=USD
+)
+```
+---
+### classmethod `.retrieve()`
+
+Retrieve an existing Account.
+
+#### Parameters
+
+1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
+2. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+3. account_id: _int_
+
+#### Example
+
+```python
+cash_on_hand = Account.retrieve(
+  session=session,
+  entity=mega_corp,
+  account_id=42
+)
+```
+---
+### `.update()`
+
+Update this Account with new metadata. *NB:* The Account instance is *not* updated in place. A new instance of Account is returned, containing the prescribed changes.
