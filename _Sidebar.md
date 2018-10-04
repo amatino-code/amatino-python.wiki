@@ -14,3 +14,4 @@
 * [CustomUnit](https://github.com/amatino-code/amatino-python/wiki/CustomUnit)
 * [Entry](https://github.com/amatino-code/amatino-python/wiki/Entry)
 * [GlobalUnit](https://github.com/amatino-code/amatino-python/wiki/GlobalUnit)
+* [LedgerRow](https://github.com/amatino-code/amatino-python/wiki/LedgerRow)
