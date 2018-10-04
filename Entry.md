@@ -65,8 +65,8 @@ Return a `list` containing pair of Entries. The two Entries will be in balance. 
 
 #### Parameters
 
-1. debit_account: _[Account](https://github.com/amatino-code/amatino-python/wiki/Account_
-2. credit_account: _[Account](https://github.com/amatino-code/amatino-python/wiki/Account_
+1. debit_account: _[Account](https://github.com/amatino-code/amatino-python/wiki/Account)_
+2. credit_account: _[Account](https://github.com/amatino-code/amatino-python/wiki/Account)_
 3. amount: _decimal.Decimal_
 4. description: _Optional[str]_
 
