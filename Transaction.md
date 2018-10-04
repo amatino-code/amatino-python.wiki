@@ -105,6 +105,7 @@ transaction = Transaction.retrieve(
   id_=458923,
   denomination=USD
 )
+```
 
 ### `.update()` -> Transaction
 
