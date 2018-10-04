@@ -111,7 +111,7 @@ Return a new `Ledger` instance.
 5. page - _int_ (Defaults to `1`)
 6. start_time - _Optional[datetime]_
 7. end_time - _Optional[datetime]_
-8. denomination - _Optional[denomination]_
+8. denomination - _Optional[[Denomination](https://github.com/amatino-code/amatino-python/wiki/Denomination)]_
 
 #### Example
 
