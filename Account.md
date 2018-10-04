@@ -39,21 +39,23 @@ The Amatino type of the Account, one of `.asset`, `.liability`, `.income`, `.exp
 _Example_: `Type.income`
 
 ---
-### `.parentAccountId` - Optional[_int_] (_int_ or _`None`_)
+### `.parent_id` - _Optional[int]_ (_int_ or _`None`_)
 
 The identifier of this Account's parent, if there is one
 
 _Example_: `154`
 
 ---
-### `.global_unit_id` - Optional[_int_] (_int_ or _`None`_)
+### `.parent` - [_Optional[Account]_]((https://github.com/amatino-code/amatino-python/wiki/) ([_Account_](https://github.com/amatino-code/amatino-python/wiki/Account) or `None`)
+---
+### `.global_unit_id` - _Optional[int]_ (_int_ or _`None`_)
 
 The identifier of this Account's denominating Global Unit, or `none` if this Account is denominated by a Custom Unit
 
 _Example_: `5`
 
 ---
-### `.custom_unit_id` - Optional[_int_] (_int_ or _`None`_)
+### `.custom_unit_id` - _Optional[int]_ (_int_ or _`None`_)
 
 The identifier of this Account's denominating Custom Unit, or `none` if this Account is denominated by a Global Unit
 
@@ -69,7 +71,7 @@ _Example_: See Denomination
 
 ---
 
-### `.counterPartyEntityId` - Optional[_str_] (_str_ or _`None`_)
+### `.counterPartyEntityId` - _Optional[str]_ (_str_ or _`None`_)
 
 The identifier of an Entity identified as a counter-party to this Account, if any
 
