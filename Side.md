@@ -1,4 +1,4 @@
-_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation) > Side
+_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation)_ > Side
 
 Sides are Amatino's name for the fundamental double-entry bookeeping building blocks, the debit and credit. They are constant and unchanging, so you can safely hard-code them into your application.
 
