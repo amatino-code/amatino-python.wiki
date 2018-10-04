@@ -64,7 +64,7 @@ Create a new Entity.
 
 #### Parameters
 
-1. session: [_Session_]((https://github.com/amatino-code/amatino-python/wiki/Session)
+1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
 2. name: _str_
 3. description: _Optional[str]_
 4. region: _Optional[[Region](https://github.com/amatino-code/amatino-python/wiki/Region)]_
@@ -112,6 +112,8 @@ Replace metadata describing this Entity. All parameters are optional, and those 
 #### Example
 
 ```python
-updated_entity = mega_corp.update(description="New, fancier description")
+updated_entity = mega_corp.update(
+  description="New, fancier description"
+)
 ```
 
