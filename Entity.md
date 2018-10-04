@@ -55,7 +55,7 @@ A indicator of whether this Entity is in an active (`True`) or deleted (`False`)
 ### .permissions_graph - [_PermissionsGraph_](https://github.com/amatino-code/amatino-python/wiki/PermissionsGraph)
 
 An object containing the permissions granted in this Entity to Users. For example, read access on a particular account.
----
+
 ## Methods
 
 ### classmethod `.create()` -> Entity
