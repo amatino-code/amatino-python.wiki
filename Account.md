@@ -1,4 +1,4 @@
-_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Entity) > Account_
+_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation) > Account_
 
 An Account is collection of related economic activity. For example, an Account might represent a bank account, income from a particular client, or entity equity. Many Accounts together compose an Entity.
 
