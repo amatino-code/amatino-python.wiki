@@ -83,6 +83,7 @@ transaction = Transaction.create(
 )
 ```
 
+---
 ### classmethod `.retrieve()` -> Transaction
 
 Return an existing Transaction.
@@ -107,6 +108,7 @@ transaction = Transaction.retrieve(
 )
 ```
 
+---
 ### `.update()` -> Transaction
 
 Return an updated Transaction. *NB:* The Transaction instance is *not* updated in place. The updated Transaction is returned.
@@ -129,6 +131,7 @@ updated_transaction = existing_transaction.update(
 )
 ```
 
+---
 ### `.delete()` -> None:
 
 Return `None` after destroying this Transaction, such that it will be no longer included in any view of this Entity's accounting information.
