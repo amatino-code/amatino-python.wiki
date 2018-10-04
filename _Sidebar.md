@@ -15,3 +15,4 @@
 * [Entry](https://github.com/amatino-code/amatino-python/wiki/Entry)
 * [GlobalUnit](https://github.com/amatino-code/amatino-python/wiki/GlobalUnit)
 * [LedgerRow](https://github.com/amatino-code/amatino-python/wiki/LedgerRow)
+* [Session](https://github.com/amatino-code/amatino-python/wiki/Session)
