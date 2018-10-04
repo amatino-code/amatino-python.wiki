@@ -16,3 +16,4 @@
 * [GlobalUnit](https://github.com/amatino-code/amatino-python/wiki/GlobalUnit)
 * [LedgerRow](https://github.com/amatino-code/amatino-python/wiki/LedgerRow)
 * [Session](https://github.com/amatino-code/amatino-python/wiki/Session)
+* [Side](https://github.com/amatino-code/amatino-python/wiki/Side)
