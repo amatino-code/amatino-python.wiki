@@ -55,7 +55,7 @@ A indicator of whether this Entity is in an active (`True`) or deleted (`False`)
 ### .permissions_graph - [_PermissionsGraph_](https://github.com/amatino-code/amatino-python/wiki/PermissionsGraph)
 
 An object containing the permissions granted in this Entity to Users. For example, read access on a particular account.
-
+---
 ## Methods
 
 ### classmethod `.create()` -> Entity
@@ -77,7 +77,7 @@ mega_corp = Entity.create(
   name='Mega Corporation'
 )
 ```
-
+---
 ### classmethod `.retrieve()` -> Entity
 
 Retrieve an existing Entity.
@@ -95,7 +95,7 @@ mega_corp = Entity.retrieve(
   entity_id='8AXpUrZx5fpBtl1o'
 )
 ```
-
+---
 ### `.update()` -> Entity
 
 Replace metadata describing this Entity. All parameters are optional, and those that you do not provide will default to the Entity's existing properties.
