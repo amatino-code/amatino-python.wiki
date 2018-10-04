@@ -12,9 +12,9 @@ Ancillary objects support interactions with primary and derived objects. For exa
 
 ### Primary
 
-* Account
-* Entity
-* Transaction
+* [Account](https://github.com/amatino-code/amatino-python/wiki/Account)
+* [Entity](https://github.com/amatino-code/amatino-python/wiki/Entity)
+* [Transaction](https://github.com/amatino-code/amatino-python/wiki/Transaction)
 
 ### Derived
 
