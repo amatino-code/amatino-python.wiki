@@ -46,7 +46,9 @@ The identifier of this Account's parent, if there is one
 _Example_: `154`
 
 ---
-### `.parent` - [_Optional[Account]_]((https://github.com/amatino-code/amatino-python/wiki/) ([_Account_](https://github.com/amatino-code/amatino-python/wiki/Account) or `None`)
+### `.parent` - [_Optional[Account]_](https://github.com/amatino-code/amatino-python/wiki/) ([_Account_](https://github.com/amatino-code/amatino-python/wiki/Account) or `None`)
+
+The parent of this Account, if it has one
 ---
 ### `.global_unit_id` - _Optional[int]_ (_int_ or _`None`_)
 
