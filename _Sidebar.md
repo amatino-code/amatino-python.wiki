@@ -7,6 +7,7 @@
 * [Transaction](https://github.com/amatino-code/amatino-python/wiki/Transaction)
 
 ### Derived
+* [Balance](https://github.com/amatino-code/amatino-python/wiki/Balance)
 * [Ledger](https://github.com/amatino-code/amatino-python/wiki/Ledger)
 * [RecursiveLedger](https://github.com/amatino-code/amatino-python/wiki/RecursiveLedger)
 
