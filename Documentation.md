@@ -18,7 +18,7 @@ Ancillary objects support interactions with primary and derived objects. For exa
 
 ### Derived
 
-* Balance
+* [Balance](https://github.com/amatino-code/amatino-python/wiki/Balance)
 * [Ledger](https://github.com/amatino-code/amatino-python/wiki/Ledger)
 * Performance
 * Position
