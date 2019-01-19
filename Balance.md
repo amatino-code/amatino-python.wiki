@@ -49,7 +49,7 @@ _Example_: `False`
 ---
 ### `.generated_time` - _datetime_
 
-The time at which this Ledger object was generated.
+The time at which this Balance object was generated.
 
 _Example_: `datetime.datetime(2019, 1, 18, 21, 4, 43, 557821)`
 
