@@ -52,7 +52,7 @@ The integer number of recursive layers to which this Performance reaches. For ex
 _Example_: `3`
 
 ---
-### `.denomination` - [_Denomation_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Denomination)
+### `.denomination` - [_Denomination_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Denomination)
 
 The denominating unit of this Performance, either a [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) or a [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit). Accessing the `.denomination` property will cause a synchronous call to the API. Successive accesses will return cached data.
 
@@ -76,6 +76,7 @@ _Example_: `None`
 A `list` of `TreeNode` objects, each representing a top-level income Account node in the hierarchy of Accounts this Performance describes. If the Entity in question has no income accounts, this list will be empty.
 
 _Example_: See [TreeNode](https://github.com/amatino-code/amatino-python/wiki/Tree-Node)
+
 ---
 ### `.has_income` - _bool_
 
