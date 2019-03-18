@@ -21,4 +21,5 @@
 * [LedgerRow](https://github.com/amatino-code/amatino-python/wiki/LedgerRow)
 * [Session](https://github.com/amatino-code/amatino-python/wiki/Session)
 * [Side](https://github.com/amatino-code/amatino-python/wiki/Side)
+* [TreeNode](https://github.com/amatino-code/amatino-python/wiki/Tree-Node)
 * [AMType](https://github.com/amatino-code/amatino-python/wiki/AMType)
