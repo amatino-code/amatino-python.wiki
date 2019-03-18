@@ -60,7 +60,7 @@ The string name of the Account this TreeNode describes.
 _Example_: `Current Assets`
 
 ---
-### `.am_type` - [_AMType_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/AMType)
+### `.am_type` - [_AMType_](https://github.com/amatino-code/amatino-python/wiki/AMType)
 
 The AMType of the Account this TreeNode describes, one of asset, liability, equity, income, or expense.
 
