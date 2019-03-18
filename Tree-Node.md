@@ -39,40 +39,40 @@ The number of levels into the hierarchy at which the Account this TreeNode descr
 _Example_: `2`
 
 ---
-### `.denomination` - [_Denomation_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Denomination)
+### `.account_balance` - _Decimal_
 
-The denominating unit of this Balance, either a [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) or a [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit). Retrieving the `.denomination` property will cause a synchronous call to the API.
+The sum total of all Transactions party to the Account this TreeNode describes, as at the date of the higher-order object that controls this TreeNode.
 
----
-### `.is_recursive` - _bool_
-
-An assertion that this is not a [RecursiveBalance](https://github.com/amatino-code/amatino-code/amatino-python/wiki/RecursiveBalance)
-
-_Example_: `False`
+_Example_: `Decimal('1142')
 
 ---
-### `.generated_time` - _datetime_
+### `.recursive_balance` - _Decimal_
 
-The time at which this Balance object was generated.
+The sum total of all Transactions party to the Account this TreeNode describes, and all of the children of that Account.
 
-_Example_: `datetime.datetime(2019, 1, 18, 21, 4, 43, 557821)`
-
----
-### `.global_unit_id` - _Optional[int]_
-
-The integer identifier of the [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) denominating this Balance, if any.
-
-_Example_: `5`
+_Example_: `Decimal('4211')`
 
 ---
-### `.custom_unit_id` - _Optional[int]_
+### `.name` - _str_
 
-The integer identifier of the [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit) denominating this Balance, if any.
+The string name of the Account this TreeNode describes.
 
-_Example_: `None`
+_Example_: `Current Assets`
 
 ---
-### `.page` - _int_
+### `.am_type` - [_AMType_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/AMType)
+
+The AMType of the Account this TreeNode describes, one of asset, liability, equity, income, or expense.
+
+_Example_: `AMType.asset`
+
+---
+### `.children` - _[List[TreeNode]](https://github.com/amatino-code/amatino-code/amatino-python/wiki/TreeNode)_
+
+A recursive list of TreeNodes describing the children of the Account this TreeNode describes. It said Account has no children, the list will be empty.
+
+---
+### `.has` - _int_
 
 The integer number of the page of all potential Ledger data that this Ledger instance presents.
 
