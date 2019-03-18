@@ -1,4 +1,4 @@
-_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation) > Balance_
+_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation) > TreeNode_
 
 A Tree Node is a specialised view of an [Account](https://github.com/amatino-code/amatino-python/wiki/Account). It provides a recursive and individual balance for an Account. You will never interact with Tree Nodes' directly, instead you will receive lists of Tree Nodes as components of requests for Trees, [Positions](https://github.com/amatino-code/amatino-python/wiki/Position), and [Performances](https://github.com/amatino-code/amatino-python/wiki/Performance).
 
