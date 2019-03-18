@@ -72,32 +72,8 @@ _Example_: `AMType.asset`
 A recursive list of TreeNodes describing the children of the Account this TreeNode describes. It said Account has no children, the list will be empty.
 
 ---
-### `.has` - _int_
+### `.has_children` - _bool_
 
-The integer number of the page of all potential Ledger data that this Ledger instance presents.
+`True` if the Account this TreeNode describes has any children. When `True`, you can expect that the `list` in `.children` is not empty.
 
-_Example_: `1`
-
-
-## Methods
-
-### classmethod `.retrieve()` -> Balance
-
-Return a new `Balance` instance. 
-
-#### Parameters
-
-1. entity - [_Entity_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Entity)
-2. account - [_Account_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Account)
-3. balance_time - _Optional[datetime]_
-4. denomination - _Optional[[Denomination](https://github.com/amatino-code/amatino-python/wiki/Denomination)]_
-
-#### Example
-
-```python
-balance = Balance.retrieve(
-  entity=mega_corp,
-  account=cash_account
-)
-print(balance.magnitude)
-```
+_Example_: `True`
