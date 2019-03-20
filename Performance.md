@@ -98,6 +98,18 @@ _Example_: See [TreeNode](https://github.com/amatino-code/amatino-python/wiki/Tr
 
 _Example_: `False`
 
+### `.total_expenses` - _Decimal_
+
+The sum of the recursive balances of all top-level expense accounts in this Performance.
+
+---
+
+### `.total_income` - _Decimal_
+
+The sum of the recursive balances of all top-level income accounts in this Performance.
+
+---
+
 
 ## Methods
 
