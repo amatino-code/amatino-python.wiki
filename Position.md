@@ -99,11 +99,32 @@ A `list` of `TreeNode` objects, each representing a top-level equity Account nod
 _Example_: See [TreeNode](https://github.com/amatino-code/amatino-python/wiki/Tree-Node)
 
 ---
+
 ### `.has_equities` - _bool_
 
 `True` if this Position has at least one equity TreeNode in the `.equity` property.
 
 _Example_: `False`
+
+---
+
+### `.total_liabilities` - _Decimal_
+
+The sum of the recursive balances of all top-level liability accounts in this Position.
+
+---
+
+### `.total_equity` - _Decimal_
+
+The sum of the recursive balances of all top-level equity accounts in this Position.
+
+---
+
+### `.total_assets` - _Decimal_
+
+The sum of the recursive balances of all top-level asset accounts in this Position
+
+---
 
 ## Methods
 
