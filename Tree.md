@@ -180,21 +180,22 @@ Return the top level Tree Nodes in this Tree having the supplied Amatino Type.
 
 1. am_type: [_AMType_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/AMType)
 
-### classmethod `.retrieve()` -> Position
+---
 
-Return a new `Position` instance. 
+### classmethod `.retrieve()` -> Tree
+
+Return a new `Tree` instance. 
 
 #### Parameters
 
 1. entity - [_Entity_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Entity)
 2. balance_time - _datetime_
 3. denomination - _[Denomination](https://github.com/amatino-code/amatino-python/wiki/Denomination)_
-4. depth - _Optional[int]_
 
 #### Example
 
 ```python
-balance_sheet = Position.retrieve(
+tree = Tree.retrieve(
   entity=mega_corp,
   balance_time=datetime.utcnow()
   denomination=USD
