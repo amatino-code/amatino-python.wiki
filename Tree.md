@@ -41,14 +41,14 @@ The denominating unit of this Tree, either a [GlobalUnit](https://github.com/ama
 ---
 ### `.global_unit_id` - _Optional[int]_
 
-The integer identifier of the [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) that denominates this Position, or `None` if this Position is denominated in a [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit).
+The integer identifier of the [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit) that denominates this Tree, or `None` if this Tree is denominated in a [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit).
 
 _Example_: `5`
 
 ---
 ### `.custom_unit_id` - _Optional[int]_
 
-The integer identifier of the [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit) that denominates this Position, or `None` if this Position is denominated in a [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit).
+The integer identifier of the [CustomUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/CustomUnit) that denominates this Tree, or `None` if this Tree is denominated in a [GlobalUnit](https://github.com/amatino-code/amatino-code/amatino-python/wiki/GlobalUnit).
 
 _Example_: `None`
 
