@@ -24,7 +24,7 @@ Ancillary objects support interactions with primary and derived objects. For exa
 * [Position](https://github.com/amatino-code/amatino-python/wiki/Position)
 * [Recursive Ledger](https://github.com/amatino-code/amatino-python/wiki/RecursiveLedger)
 * [Recursive Balance](https://github.com/amatino-code/amatino-python/wiki/Recursive-Balance)
-* Tree
+* [Tree](https://github.com/amatino-code/amatino-python/wiki/Tree)
 
 ### Ancillary
 
