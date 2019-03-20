@@ -13,6 +13,7 @@
 * [Position](https://github.com/amatino-code/amatino-python/wiki/Position)
 * [RecursiveBalance](https://github.com/amatino-code/amatino-python/wiki/Recursive-Balance)
 * [RecursiveLedger](https://github.com/amatino-code/amatino-python/wiki/RecursiveLedger)
+* [Tree](https://github.com/amatino-code/amatino-python/wiki/Tree)
 
 ### Ancillary
 * [CustomUnit](https://github.com/amatino-code/amatino-python/wiki/CustomUnit)
