@@ -102,21 +102,19 @@ Create a new Account
 
 #### Parameters
 
-1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
-2. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
-3. name: _str_
-4. am_type: [_AMType_](https://github.com/amatino-code/amatino-python/wiki/AMType)
-5. denomination: [_Denomination_](https://github.com/amatino-code/amatino-python/wiki/Denomination)
-6. description: _Optional[str]_
-7. parent: [_Optional[Account]_](https://github.com/amatino-code/amatino-python/wiki/Account)
-8. counter_party: [_Optional[Entity]_](https://github.com/amatino-code/amatino-python/wiki/Entity)
-9. color: [_Optional[Color]_](https://github.com/amatino-code/amatino-python/wiki/Color)
+1. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+2. name: _str_
+3. am_type: [_AMType_](https://github.com/amatino-code/amatino-python/wiki/AMType)
+4. denomination: [_Denomination_](https://github.com/amatino-code/amatino-python/wiki/Denomination)
+5. description: _Optional[str]_
+6. parent: [_Optional[Account]_](https://github.com/amatino-code/amatino-python/wiki/Account)
+7. counter_party: [_Optional[Entity]_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+8. color: [_Optional[Color]_](https://github.com/amatino-code/amatino-python/wiki/Color)
 
 #### Example
 
 ```python
 cash_on_hand = Account.create(
-  session=session,
   entity=mega_corp,
   description='Cash on hand',
   am_type=AMType.asset,
@@ -130,15 +128,13 @@ Retrieve an existing Account.
 
 #### Parameters
 
-1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
-2. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
-3. account_id: _int_
+1. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+2. account_id: _int_
 
 #### Example
 
 ```python
 cash_on_hand = Account.retrieve(
-  session=session,
   entity=mega_corp,
   account_id=42
 )
