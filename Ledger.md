@@ -6,7 +6,7 @@ You can request Ledgers in arbitrary [Global](https://github.com/amatino-code/am
 
 Amatino will return a maximum total of 1,000 [Ledger Rows](https://github.com/amatino-code/amatino-python/wiki/LedgerRow) per retrieval request. If the Ledger you define spans more than 1,000 rows, it will be broken into pages you can retrieve separately.
 
-Ledger complies with the Python iterator (`__iter__`) and length (`__len__`) protocols, meaning you can iterator over and call `len()` on a Ledger instance.
+Ledger complies with the Python `Sequence` protocol, meaning you can iterate over constituent `LedgerRows`, call `len()`, and access elements by subscript.
 
 ## Properties
 
