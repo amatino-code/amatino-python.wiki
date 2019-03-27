@@ -39,4 +39,4 @@ Ancillary objects support interactions with primary and derived objects. For exa
 * [Tree Node](https://github.com/amatino-code/amatino-python/wiki/Tree-Node)
 * [AMType](https://github.com/amatino-code/amatino-python/wiki/AMType)
 * [User](https://github.com/amatino-code/amatino-python/wiki/User)
-* UserList
+* [UserList](https://github.com/amatino-code/amatino-python/wiki/UserList)
