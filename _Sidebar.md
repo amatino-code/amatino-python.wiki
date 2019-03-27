@@ -25,3 +25,4 @@
 * [TreeNode](https://github.com/amatino-code/amatino-python/wiki/Tree-Node)
 * [AMType](https://github.com/amatino-code/amatino-python/wiki/AMType)
 * [User](https://github.com/amatino-code/amatino-python/wiki/User)
+* [UserList](https://github.com/amatino-code/amatino-python/wiki/UserList)
