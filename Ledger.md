@@ -104,20 +104,18 @@ Return a new `Ledger` instance.
 
 #### Parameters
 
-1. session - [_Session_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Session)
-2. entity - [_Entity_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Entity)
-3. account - [_Account_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Account)
-4. order - [_LedgerOrder_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/LedgerOrder) (Defaults to `.YOUNGEST_FIRST`)
-5. page - _int_ (Defaults to `1`)
-6. start_time - _Optional[datetime]_
-7. end_time - _Optional[datetime]_
-8. denomination - _Optional[[Denomination](https://github.com/amatino-code/amatino-python/wiki/Denomination)]_
+1. entity - [_Entity_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Entity)
+2. account - [_Account_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/Account)
+3. order - [_LedgerOrder_](https://github.com/amatino-code/amatino-code/amatino-python/wiki/LedgerOrder) (Defaults to `.YOUNGEST_FIRST`)
+4. page - _int_ (Defaults to `1`)
+5. start_time - _Optional[datetime]_
+6. end_time - _Optional[datetime]_
+7. denomination - _Optional[[Denomination](https://github.com/amatino-code/amatino-python/wiki/Denomination)]_
 
 #### Example
 
 ```python
 ledger = Ledger.retrieve(
-  session=session,
   entity=mega_corp,
   account=cash_account
 )
