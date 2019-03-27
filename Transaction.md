@@ -60,18 +60,16 @@ Return a new Transaction, created using the supplied parameters
 
 #### Parameters
 
-1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
-2. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
-3. time: _datetime_
-4. entries: _List[[Entry](https://github.com/amatino-code/amatino-python/wiki/Entry)]_
-5. denomination: [_Denomination_](https://github.com/amatino-code/amatino-python/wiki/Denomination)
-6. description: _Optional[str]_
+1. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+2. time: _datetime_
+3. entries: _List[[Entry](https://github.com/amatino-code/amatino-python/wiki/Entry)]_
+4. denomination: [_Denomination_](https://github.com/amatino-code/amatino-python/wiki/Denomination)
+5. description: _Optional[str]_
 
 #### Example
 
 ```python
 transaction = Transaction.create(
-  session=session,
   entity=mega_corp,
   time=datetime.utcnow(),
   entries=[
@@ -92,16 +90,14 @@ Note that a Denomination is required - A Transaction may touch Accounts with het
 
 #### Parameters
 
-1. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
-2. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
-3. id_: _int_
-4. denomination: Denomination
+1. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
+2. id_: _int_
+3. denomination: Denomination
 
 #### Example
 
 ```python
 transaction = Transaction.retrieve(
-  session=session,
   entity=mega_corp,
   id_=458923,
   denomination=USD
@@ -145,6 +141,3 @@ _None_
 ```python
 existing_transaction.delete()
 ```
-
-
-
