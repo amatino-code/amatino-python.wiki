@@ -18,6 +18,7 @@ The integer identifier of this Amatino user. Unique across all of Amatino.
 
 _Example_: `572423945834412`
 
+---
 ### `.email` - _Optional[str]_
 
 The email address of this User. If the User is a white-label user created via the Amatino API, this value will be `None`.
@@ -27,14 +28,14 @@ _Example_: `clever@cookie.org`
 ---
 ### `.name` - _Optional[str]_
 
-The name of this User. If the User is a white-label user created via the Amatino API, this value will be `None`.
+The name of this User. If the User is a white-label user created via the Amatino API, this value may be `None`.
 
 _Example_: `'Tony Stark'`
 
 ---
 ### `.handle` - _Optional[str]_
 
-A nickname for this User. If the User is a white-label user created via the Amatino API, this value will be `None`.
+A nickname for this User. This value will be `None`.
 
 _Example_: `'Ironman`'
 
@@ -46,21 +47,24 @@ _Example_: `None`
 
 ## Methods
 
-### classmethod `.create_with_email()` -> Session
+### classmethod `.create()` -> User
 
-Return a new Session created using a User email as the identifying credential
+Return a newly created User.
 
 #### Parameters
 
-1. email - _str_
+1. session - [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
 2. secret - _str_
+3. name - _Optional[str]_
+4. handle - _Optional[str]_
 
 #### Example
 
 ```python
-session = Session.create_with_email(
-  email='clever@example.com',
-  secret='high entropy passphrase'
+elon = User.create(
+  session=session,
+  secret='very good passphrase',
+  name='Elon Musk'
 )
 ```
 
