@@ -85,6 +85,7 @@ elon = User.retrieve(
   session=sessionl
   id_=8973009721414582153
 )
+```
 
 ---
 ### `.delete()` -> None
