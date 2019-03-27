@@ -69,19 +69,39 @@ elon = User.create(
 ```
 
 ---
-### classmethod `.create_with_user_id()` -> Session
+### classmethod `.retrieve()` -> User
 
-Return a new Session created using a User integer identifier as the identifying credential.
+Return an existing User
 
 #### Parameters
 
-1. user_id - _int_
-2. secret - _str_
+1. session - [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
+2. id_ - _int_
 
 #### Example
 
 ```python
-session = Session.create_with_user_id(
-  user_id=8973009721414582153,
-  secret='High entropy passphrase'
+elon = User.retrieve(
+  session=sessionl
+  id_=8973009721414582153
 )
+
+---
+### `.delete()` -> None
+
+Delete this User.
+
+#### Parameters
+
+None.
+
+#### Example
+
+```python
+elon = User.retrieve(
+  session=sessionl
+  id_=8973009721414582153
+)
+
+elon.delete()
+```
