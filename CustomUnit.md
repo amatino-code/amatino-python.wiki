@@ -66,18 +66,16 @@ Return a newly created CustomUnit
 #### Parameters
 
 1. entity: [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
-2. session: [_Session_](https://github.com/amatino-code/amatino-python/wiki/Session)
-3. name: _str_
-4. code: _str_
-5. exponent: _int_
-6. description: _Optional[str]_
-7. priority: _Optional[int]_
+2. name: _str_
+3. code: _str_
+4. exponent: _int_
+5. description: _Optional[str]_
+6. priority: _Optional[int]_
 
 #### Example
 
 ```python
 btc = CustomUnit.create(
-  session=session,
   entity=mega_corp,
   name='Bitcoin',
   code='BTC',
@@ -93,15 +91,13 @@ Return an existing CustomUnit
 #### Parameters
 
 1. entity: _[Entity](https://github.com/amatino-code/amatino-python/wiki/Entity)_
-2. session: _[Session](https://github.com/amatino-code/amatino-python/wiki/Session)_
-3. custom_unit_id: _int_
+2. custom_unit_id: _int_
 
 #### Example
 
 ```python
 btc = CustomUnit.retrieve(
   entity=mega_corp,
-  session=session,
   custom_unit_id=420
 )
 ```
