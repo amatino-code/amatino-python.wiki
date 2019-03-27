@@ -2,7 +2,9 @@ _[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentati
 
 A User List is a collection of Users for whom the retrieving User has billing responsibility, and who were created using the Amatino API.
 
-The User List excludes Users managed by the [billing dashboard](https://amatino.io/billing/manage-users). See the [User object documentation page](https://github.com/amatino-code/amatino-python/wiki/User_ for a description of the distinction between API-created users and those managed by the billing dashboard.
+The User List excludes Users managed by the [billing dashboard](https://amatino.io/billing/manage-users). See the [User object documentation page](https://github.com/amatino-code/amatino-python/wiki/User) for a description of the distinction between API-created users and those managed by the billing dashboard.
+
+UserList complies with the Python `Sequence` protocol, meaning you can iterate over constituent `Users`, call `len()`, and access elements by integer subscript.
 
 ## Properties
 
