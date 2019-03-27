@@ -16,6 +16,7 @@ The underlying credentials used to retrieve this Transaction instance
 ### `.entity` - [_Entity_](https://github.com/amatino-code/amatino-python/wiki/Entity)
 
 The Entity which this Transaction describes
+
 ---
 ### `.time` - _datetime_
 
