@@ -1,7 +1,7 @@
-_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation) > RecursiveBalance_
+_[Documentation](https://github.com/amatino-code/amatino-python/wiki/Documentation) > Recursive Balance_
 
 
-A Balance represents the sum total value of all [Entries](https://github.com/amatino-code/amatino-python/wiki/entries) party to an [Account](https://github.com/amatino-code/amatino-python/wiki/account), and all of that Account's children.
+A Recursive Balance represents the sum total value of all [Entries](https://github.com/amatino-code/amatino-python/wiki/entries) party to an [Account](https://github.com/amatino-code/amatino-python/wiki/account), and all of that Account's children.
 
 
 ## Properties
